@@ -393,4 +393,3 @@ window.addEventListener('message', function (event) {
 });
 
 document.addEventListener('DOMContentLoaded', onLoad);
-window.addEventListener('message', onMessage);
